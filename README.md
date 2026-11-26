@@ -17,7 +17,7 @@ I like building things end to end: a data structure from scratch in C++, a backe
 
 ### Skills
 
-- **Languages:** Python, C++, SQL, R, Java, JavaScript
+- **Languages:** Python, C++, SQL, R, Java
 - **Data & ML:** Pandas, NumPy, Scikit-learn, TextBlob, Tableau, Excel
 - **Backend & web:** Flask, Streamlit, REST APIs, React
 - **Tools:** Git, Linux, MySQL
