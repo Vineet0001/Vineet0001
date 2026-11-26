@@ -24,4 +24,4 @@ I like building things end to end: a data structure from scratch in C++, a backe
 
 ### Contact
 
-[LinkedIn](https://linkedin.com/in/vineetpal0001) · vineet0001pal@gmail.com
+[Portfolio](https://vineet0001.github.io) · [LinkedIn](https://linkedin.com/in/vineetpal0001) · vineet0001pal@gmail.com
